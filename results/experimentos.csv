@@ -1,0 +1,15 @@
+Exp,Modelo,Configuración,Texto,Accuracy,F1 macro,F1 desv.,F1 entrenamiento
+E1,Naive Bayes,alpha = 0.1,texto_limpio,0.8205,0.7682,0.0159,0.9689
+E2,Naive Bayes,alpha = 0.5,texto_limpio,0.8148,0.7697,0.0274,0.9641
+E3,Naive Bayes,alpha = 1.0,texto_limpio,0.8035,0.7537,0.025,0.9453
+E4,Naive Bayes,alpha = 2.0,texto_limpio,0.7949,0.7202,0.055,0.9201
+E5,Random Forest,"50 árboles, profundidad sin límite",texto_limpio,0.7948,0.7233,0.0616,1.0
+E6,Random Forest,"100 árboles, profundidad sin límite",texto_limpio,0.8005,0.726,0.0572,1.0
+E7,Random Forest,"200 árboles, profundidad sin límite",texto_limpio,0.8062,0.7366,0.0566,1.0
+E8,Random Forest,"200 árboles, profundidad 10",texto_limpio,0.6837,0.4964,0.0631,0.7282
+E9,Naive Bayes,alpha = 0.5 | Sin limpieza,texto,0.8206,0.7723,0.0469,0.9856
+E10,Random Forest,200 árboles | Sin limpieza,texto,0.8005,0.7297,0.0432,1.0
+E11,Naive Bayes,alpha = 0.5 | Sin stop words,texto_sin_stop,0.792,0.7445,0.0206,0.9633
+E12,Random Forest,200 árboles | Sin stop words,texto_sin_stop,0.8119,0.7436,0.0525,1.0
+E13,Naive Bayes,alpha = 0.5 | Sin stop words + lematización,texto_limpio,0.8148,0.7697,0.0274,0.9641
+E14,Random Forest,200 árboles | Sin stop words + lematización,texto_limpio,0.8062,0.7366,0.0566,1.0
