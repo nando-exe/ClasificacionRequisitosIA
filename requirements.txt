@@ -1,8 +1,10 @@
 pandas
 numpy
-scikit-learn
+# El modelo guardado se entrenó con esta versión (la de Google Colab).
+# Con otra versión puede fallar al cargar models/modelo_final.joblib.
+scikit-learn==1.6.1
 nltk
 matplotlib
 seaborn
-streamlit
+streamlit>=1.40
 joblib
