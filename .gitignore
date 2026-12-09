@@ -225,3 +225,15 @@ __marimo__/
 kaggle.json
 .DS_Store
 Thumbs.db
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Credenciales (NUNCA subir)
+kaggle.json
+
+# Dataset: la licencia en Kaggle es "Unknown", no se redistribuye.
+# Ver README para descargarlo.
+data/raw/*
+!data/raw/.gitkeep
