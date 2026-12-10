@@ -8,8 +8,8 @@ y se comparan dos clasificadores supervisados: **Naive Bayes** y **Random Forest
 
 ## Integrantes
 
-- [Nombre completo] — [usuario de GitHub]
-- [Nombre completo] — [usuario de GitHub]
+- Benitez Aguilar Andre Fernando — nando-exe
+- Torres Hernández Rodrigo — 404RoiNotFound
 
 ## Estructura del repositorio
 
